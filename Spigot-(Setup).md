@@ -1,8 +1,7 @@
 #**Spigot setup steps.**
 
 **The first time you select Spigot you will be greeted with only 3 versions as shown below.**
-
-![](<a href="http://imgur.com/poJ4JCx"><img src="http://i.imgur.com/poJ4JCx.png" title="source: imgur.com" /></a>)
+<a href="http://imgur.com/poJ4JCx"><img src="http://i.imgur.com/poJ4JCx.png" title="source: imgur.com" /></a>
 
 After the download you will be left with the version select screen.(May be out of order)
  
