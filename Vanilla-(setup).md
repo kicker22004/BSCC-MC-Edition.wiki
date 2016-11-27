@@ -12,3 +12,5 @@ After the download you will be left with the version select screen.(May be out o
 
 **Your next screen will be the EULA agreement. (assuming all goes well)
 If you pick false at this point by mistake you can always return with `BSCC eula`**
+
+**You will have the ability after setup to select start on boot, This will automatically start your server after reboot's or power failures.**
