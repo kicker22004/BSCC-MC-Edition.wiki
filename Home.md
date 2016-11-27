@@ -19,3 +19,5 @@ You will be greeted with the welcome screen and it will guide you through the in
 
 ##Setup guides below.
 1. [Vanilla Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Vanilla-(setup))
+2. [Spigot Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Spigot-(Setup))
+3. [Bukkit Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Bukkit-(Setup))
