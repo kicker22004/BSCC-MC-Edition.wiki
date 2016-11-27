@@ -18,4 +18,4 @@ You will be greeted with the welcome screen and it will guide you through the in
 
 
 ##Setup guides below.
-1. [Vanilla Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Vanilla-%28setup%29/_edit#vanilla-setup-steps)
+1. [Vanilla Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Vanilla-(setup))
