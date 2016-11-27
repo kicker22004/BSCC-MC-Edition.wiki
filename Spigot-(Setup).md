@@ -3,7 +3,7 @@
 **The first time you select Spigot you will be greeted with only 3 versions as shown below.**
 <a href="http://imgur.com/poJ4JCx"><img src="http://i.imgur.com/poJ4JCx.png" title="source: imgur.com" /></a>
 
-**These versions are only avialible because they are in a file to download them from a site (because Spigot is now build only). To add more versions you will want to add to the download list found under `[/opt/BSCC/Files/spigot.list]`.
+**These versions are only available because they are in a file to download them from a site (because Spigot is now build only). To add more versions you will want to add to the download list found under `[/opt/BSCC/Files/spigot.list]`.
 You can find more download links at [getspigot.org](http://getspigot.org)**
 
 * Be sure to add the space after the "=" sign or they will fail to be found.
