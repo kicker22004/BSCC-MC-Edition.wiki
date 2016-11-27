@@ -15,3 +15,7 @@ You will be greeted with the welcome screen and it will guide you through the in
 * `BSCC`
 * Debug isn't needed at this point so you can leave it off unless you are having issues.
 <a href="http://imgur.com/6VPM2ZJ"><img src="http://i.imgur.com/6VPM2ZJ.png" title="source: imgur.com" /></a>
+
+
+##Setup guides below.
+1. [Vanilla Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Vanilla-%28setup%29/_edit#vanilla-setup-steps)
