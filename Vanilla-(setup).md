@@ -14,3 +14,7 @@ After the download you will be left with the version select screen.(May be out o
 If you pick false at this point by mistake you can always return with `BSCC eula`**
 
 **You will have the ability after setup to select start on boot, This will automatically start your server after reboot's or power failures.**
+
+You might be asked for your sudo password once completed, This has to do with cronjobs.(currently a bug until another release)
+
+##To launch BSCC just type `BSCC menu` This is case sensitive. 
