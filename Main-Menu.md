@@ -33,8 +33,14 @@
 
 ## Storage Info
 * This is a new addition to BSCC and allows for fast information as to where your storage is at and what might be taking too much space.
-      * **Minecraft** server size: Is the home directory for Minecraft. It's location is `/opt/BSCC/minecraft_server`.
-      * World size: Is the actual size of your world located in: `/opt/BSCC/minecraft_server/"Yourworldnamehere"`
-      * Backup size: This will usually just be the size of your Minecraft server as it is a Rsync of the home directory.                 It can be found in `/opt/BSCC/rsync_backup` 
-      * Archive size: This will change based on how often you make archives, Archives are the best way to backup and restore your Minecraft world in BSCC. It can be used for moving your server to new and more powerful hardware with ease. It's location is: `/opt/BSCC/archive`
-      * Map size: This is new to BSCC (beta), It will be the size of your world's map. It uses `Overviewer` to build an online map that you can view at `localhost or ip` in your browser or from another machine. It's location is: `/opt/BSCC/mcmaps`
+      * **Minecraft server size:** Is the home directory for Minecraft. It's location is `/opt/BSCC/minecraft_server`.
+      * **World size:** Is the actual size of your world located in: `/opt/BSCC/minecraft_server/"Yourworldnamehere"`
+      * **Backup size:** This will usually just be the size of your Minecraft server as it is a Rsync of the home directory.                 It can be found in `/opt/BSCC/rsync_backup` 
+      * **Archive size:** This will change based on how often you make archives, Archives are the best way to backup and restore your Minecraft world in BSCC. It can be used for moving your server to new and more powerful hardware with ease. It's location is: `/opt/BSCC/archive`
+      * **Map size:** This is new to BSCC (beta), It will be the size of your world's map. It uses `Overviewer` to build an online map that you can view at `localhost or ip` in your browser or from another machine. It's location is: `/opt/BSCC/mcmaps`
+      * **Total BSCC size:** This is how much space BSCC is taking as a whole. It's located at: `/opt/BSCC/`
+      * **Total HDD storage free:** This will just show you how much free space is left on your server.
+
+## Update BSCC
+* This will check the github for a stable update and update your BSCC.
+* A few things to note here, You will have to enter your `sudo password` then re-select update BSCC. After the update is done you will have to exit BSCC and re-launch it for the version to update correctly.
