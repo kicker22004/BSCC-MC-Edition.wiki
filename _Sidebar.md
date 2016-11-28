@@ -1,5 +1,5 @@
 ### Home
-[Install](https://github.com/kicker22004/BSCC-MC-Edition/wiki)
+[Install](https://github.com/kicker22004/BSCC-MC-Edition/wiki)<br>
 [Main Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Main-Menu)
 
 
