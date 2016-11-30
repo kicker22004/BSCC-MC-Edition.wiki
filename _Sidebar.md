@@ -9,4 +9,5 @@
 
 ### BSCC Menu
 [Main Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Main-Menu)<br>
-[Admin Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Admin-Menu)
+[Admin Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Admin-Menu)<br>
+[Advanced Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Advanced-Menu)
