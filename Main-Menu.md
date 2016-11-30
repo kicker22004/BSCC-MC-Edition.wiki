@@ -44,3 +44,6 @@
 ## Update BSCC
 * This will check the github for a stable update and update your BSCC.
 * A few things to note here, You will have to enter your `sudo password` then re-select update BSCC. After the update is done you will have to exit BSCC and re-launch it for the version to update correctly.
+
+## Next step
+[Admin Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Admin-Menu)
