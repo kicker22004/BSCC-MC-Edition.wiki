@@ -43,3 +43,6 @@ This section is under construction and expecting changes, Currently there is onl
 This contains all your beta features and uninstall features.
 * For more information check out the Advanced Menu tab.
 * Placeholder for tab
+
+## Next step
+[Advanced Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Advanced-Menu)
