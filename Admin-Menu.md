@@ -23,3 +23,23 @@ This was originally put into BSCC for fun and games, It would allow me to enter 
 * You can enter any type of message and it will be displayed as a whisper to the user so it doesn't spam the server.
 * There is a default message located in `/opt/BSCC/Files/RandomMSG.txt`.
 * You can also just enter things via the file listed above, Don't leave blank lines!.
+
+## Op/Deop
+I think the title here is very clear.
+* **OP** Will give you a list of online players to give OP permissions to.
+* **DeOp** Will check for users that are OPed and remove their OP permissions.
+
+## Server Properties
+This will allow you to change settings in the server properties file without having to leave BSCC.<br>
+**Note!, You will need to reboot your Minecraft server for the settings to take effect.**
+
+## Start on boot
+If you want the server to start as soon as your machine comes online, Or from a power failure or system crash.
+
+## Backup/Restore
+This section is under construction and expecting changes, Currently there is only the option to restore the system from an Archive Backup.
+
+## Advanced Menu
+This contains all your beta features and uninstall features.
+* For more information check out the Advanced Menu tab.
+* Placeholder for tab
