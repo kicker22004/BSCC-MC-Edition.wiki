@@ -18,3 +18,6 @@ If you pick false at this point by mistake you can always return with `BSCC eula
 You might be asked for your sudo password once completed, This has to do with cronjobs.(currently a bug until another release)
 
 ##To launch BSCC just type `BSCC menu` This is case sensitive. 
+
+## Next step
+[Main Menu](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Main-Menu)
