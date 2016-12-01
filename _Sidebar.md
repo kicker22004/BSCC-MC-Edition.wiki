@@ -14,3 +14,4 @@
 
 ## Extra's and Troubleshooting
 [Fast Commands](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Fast-Commands)<br>
+[https://github.com/kicker22004/BSCC-MC-Edition/wiki/Troubleshooting](Troubleshooting)
