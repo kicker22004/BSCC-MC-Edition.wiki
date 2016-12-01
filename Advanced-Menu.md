@@ -1,11 +1,11 @@
 #**BSCC Advanced Menu**
 
 **Anything beta or new will be found here first, Also uninstall features.**
-<a href="http://imgur.com/70Q8VIY"><img src="http://i.imgur.com/70Q8VIY.png" title="source: imgur.com" /></a>
+![Admin Advanced Menu](http://i.imgur.com/70Q8VIY.png)
 
 ## Crontab
 Crontab will give you many settings to choose from as seen below..
-<a href="http://imgur.com/tnD6xTP"><img src="http://i.imgur.com/tnD6xTP.png" title="source: imgur.com" /></a>
+![Crontab](http://i.imgur.com/tnD6xTP.png)
 
 After selecting your option you will then be asked how often you want the server to do that task.
 
