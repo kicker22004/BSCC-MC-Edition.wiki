@@ -3,7 +3,7 @@
 **The first time you select Vanilla you will have a pause while the program grabs all of the versions available, This can take some time based on your internet.**
 
 After the download you will be left with the version select screen.(May be out of order)
-<a href="http://imgur.com/jxBynVk"><img src="http://i.imgur.com/jxBynVk.png" title="source: imgur.com" /></a> 
+![Vanilla_Version](http://i.imgur.com/jxBynVk.png)
 
 **Once you select your version you will be asked to pick your Min/Max ram settings for the server.**
 * The top of the window will display your free memory, Please select something lower then available or your server won't load.
