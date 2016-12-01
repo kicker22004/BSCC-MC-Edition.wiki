@@ -1,10 +1,10 @@
 #**Feed The Beast setup steps.**
 
 After the download you will be left with the many different servers from FTB.
-<a href="http://imgur.com/XTFNccg"><img src="http://i.imgur.com/XTFNccg.png" title="source: imgur.com" /></a> 
+![FTB_Select](http://i.imgur.com/XTFNccg.png)
 
 After selecting the server you want you will be able to select the Server version. (In case you want an earlier version)
-<a href="http://imgur.com/p42ycjk"><img src="http://i.imgur.com/p42ycjk.png" title="source: imgur.com" /></a>
+![FTB_Versions](http://i.imgur.com/p42ycjk.png)
 
 **Once you select your version you will be asked to pick your Min/Max ram settings for the server.**
 * The top of the window will display your free memory, Please select something lower then available or your server won't load.
@@ -14,10 +14,10 @@ After selecting the server you want you will be able to select the Server versio
 * Because this is FTB you will probably want to select more ram for the server.
 
 **FTB installer has a few differences because of older versions, Because of this currently there is a few extra steps and will display an error as below.**
-<a href="http://imgur.com/jI9wzvB"><img src="http://i.imgur.com/jI9wzvB.png" title="source: imgur.com" /></a>
+![FTB_Missing](http://i.imgur.com/jI9wzvB.png)
 
 This is not a big issue and will list .jar's that are in the server directory, Please select the universal jar and everything will move forward.
-<a href="http://imgur.com/OFyLqlu"><img src="http://i.imgur.com/OFyLqlu.png" title="source: imgur.com" /></a>
+![FTB_Missing_Pick](http://i.imgur.com/OFyLqlu.png)
 
 **Your next screen will be the EULA agreement. (assuming all goes well)
 If you pick false at this point by mistake you can always return with `BSCC eula`**
