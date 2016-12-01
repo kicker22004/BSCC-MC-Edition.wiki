@@ -7,11 +7,11 @@
 * This password can be changed in `/opt/BSCC/Files/conf.cfg`
 
 ## Below you will see the Admin menu of version 1.8, We will go over each section in this guide.
-<a href="http://imgur.com/MZKCJcj"><img src="http://i.imgur.com/MZKCJcj.png" title="source: imgur.com" /></a>
+![Admin Menu](http://i.imgur.com/MZKCJcj.png)
 
 ## Console
 **The console can be used to view what the Server is doing and look for Minecraft errors. You will be given two options here.Pressing C Or Q you will have other options.**
-<a href="http://imgur.com/6rSrek8"><img src="http://i.imgur.com/6rSrek8.png" title="source: imgur.com" /></a>
+![Console](http://i.imgur.com/6rSrek8.png)
 1. Pressing `C` will allow you to send a command to the server(any command)<br>
 2. Pressing `Q` Will return you to the Admin Menu.<br>
 **Warning!!** Currently you might have to hit either C or Q multiple times for it to register depending on your machines specs
