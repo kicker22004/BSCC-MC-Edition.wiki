@@ -3,7 +3,7 @@
 **This is where you will find all of your commands and be able to change settings of your server.**
 
 ## Below you will see the Main menu of version 1.8, We will go over each section in this guide.
-<a href="http://imgur.com/LYMGpxc"><img src="http://i.imgur.com/LYMGpxc.png" title="source: imgur.com" /></a>
+![Main Menu](http://i.imgur.com/LYMGpxc.png)
 
 ## Admins only
 * This is where you will do most functions that envolve OP's or direct server changes.
@@ -29,7 +29,7 @@
 * See below for a detail view of the menu.
 * If `IP:` is blank (as mine is below) and you see an error for ifconfig, You are probably on Debian and will need to see Troubleshooting to fix this.
 * You will also have `Remote IP:` (I whited mine out below) This is the number you will give to your friends to allow them to connect to you after you have opened the ports needed. This isn't a number you give out to everyone, If you want others to join you then you really should use something like [Noip.com](noip.com).
-<a href="http://imgur.com/Ca9dX7k"><img src="http://i.imgur.com/Ca9dX7k.png?1" title="source: imgur.com" /></a>
+![Server Info](http://i.imgur.com/Ca9dX7k.png?1)
 
 ## Storage Info
 * This is a new addition to BSCC and allows for fast information as to where your storage is at and what might be taking too much space.
