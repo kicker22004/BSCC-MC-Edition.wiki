@@ -8,12 +8,12 @@
 * `./Install.sh`
 
 You will be greeted with the welcome screen and it will guide you through the installation process.
-<a href="http://imgur.com/kYARAKs"><img src="http://i.imgur.com/kYARAKs.png" title="source: imgur.com" /></a>
+![Welcome](http://i.imgur.com/kYARAKs.png)
 
 **You should return to console, type the following to enter BSCC and pick if you want to run debug on/off.**
 * `BSCC`
 * Debug isn't needed at this point so you can leave it off unless you are having issues. 
-<a href="http://imgur.com/6VPM2ZJ"><img src="http://i.imgur.com/6VPM2ZJ.png" title="source: imgur.com" /></a>
+![Install_Versions](http://i.imgur.com/6VPM2ZJ.png)
 
 ## Setup guides below.
 **Please select the type of server you wish to setup.**<br>
