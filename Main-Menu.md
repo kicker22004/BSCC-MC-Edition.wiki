@@ -27,7 +27,7 @@
 ## Info
 * An easy to use way of seeing how the server is doing.
 * See below for a detail view of the menu.
-* If `IP:` is blank (as mine is below) and you see an error for ifconfig, You are probably on Debian and will need to see Troubleshooting to fix this.
+* If `IP:` is blank (as mine is below) and you see an error for ifconfig, You are probably on Debian and will need to see [Troubleshooting](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Troubleshooting) to fix this.
 * You will also have `Remote IP:` (I whited mine out below) This is the number you will give to your friends to allow them to connect to you after you have opened the ports needed. This isn't a number you give out to everyone, If you want others to join you then you really should use something like [Noip.com](noip.com).
 ![Server Info](http://i.imgur.com/Ca9dX7k.png?1)
 
