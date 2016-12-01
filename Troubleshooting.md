@@ -1,4 +1,5 @@
 #**BSCC Troubleshooting**
+________________________________________________________________________________
 
 **Stuck at "Attempting to start the server 60%"**<br>
 This is the most common issue you might run into when first setting up your server. This is just saying for some reason the server is taking too long to start. This will timeout after 140 seconds so just wait.<br>
