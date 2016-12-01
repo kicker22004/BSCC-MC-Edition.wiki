@@ -1,7 +1,7 @@
 #**Bukkit setup steps.**
 
 **The first time you select Bukkit you will be greeted with only 3 versions as shown below.**
-<a href="http://imgur.com/KQZn8AH"><img src="http://i.imgur.com/KQZn8AH.png" title="source: imgur.com" /></a>
+![Bukkit_Select](http://i.imgur.com/KQZn8AH.png)
 
 **These versions are only available because they are in a file to download them from a site (because Bukkit is now build only). To add more versions you will want to add to the download list found under `[/opt/BSCC/Files/bukkit.list]`.
 You can find more download links at [getspigot.org](http://getspigot.org)**
