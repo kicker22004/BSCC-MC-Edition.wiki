@@ -11,3 +11,6 @@ After selecting your option you will then be asked how often you want the server
 
 ## Forge installer
 This feature is likely to be removed from BSCC due to having Bukkit and Spigot available.
+
+## Ram Settings
+This will allow you to change the settings you put in place when you setup your server the first time. Or if you wish to lower or raise the ram you set for a current Minecraft server.
