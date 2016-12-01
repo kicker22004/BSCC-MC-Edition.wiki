@@ -10,6 +10,8 @@ After the download you will be left with the version select screen.(May be out o
 * Also you should remember to select your memory correctly. Example for 512MB of ram.. You would enter 512M, For 1GB you enter 1G. 
 * BSCC will default to Minimal ram 128MB and Max to 512MB.
 
+* Currently I'm looking to make a smarter ram checker to make sure users don't select more ram for the Minecraft server then they actually have.
+
 **Your next screen will be the EULA agreement. (assuming all goes well)
 If you pick false at this point by mistake you can always return with `BSCC eula`**
 
