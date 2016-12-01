@@ -10,6 +10,7 @@ After selecting the server you want you will be able to select the Server versio
 * The top of the window will display your free memory, Please select something lower then available or your server won't load.
 * Also you should remember to select your memory correctly. Example for 512MB of ram.. You would enter 512M, For 1GB you enter 1G. 
 * BSCC will default to Minimal ram 128MB and Max to 512MB.
+* Currently I'm looking to make a smarter ram checker to make sure users don't select more ram for the Minecraft server then they actually have.
 * Because this is FTB you will probably want to select more ram for the server.
 
 **FTB installer has a few differences because of older versions, Because of this currently there is a few extra steps and will display an error as below.**
