@@ -8,4 +8,4 @@ Turn on debug and see where it's failing. `BSCC debug`<br>
 It's usually a java issue or a Ram setting problem.<br>
 1. Download a jar file and attempt to run it the old way. `java -Xmx512M -Xms128M -jar Minecraftfilehere.jar`<br>
 2. Check that java is installed `java -version`<br>
-"=========================================================================================================================="
+________________________________________________________________________________
