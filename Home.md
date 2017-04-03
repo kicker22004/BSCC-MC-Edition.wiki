@@ -19,5 +19,4 @@ You will be greeted with the welcome screen and it will guide you through the in
 **Please select the type of server you wish to setup.**<br>
 [Vanilla Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Vanilla-(setup))<br>
 [Spigot Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Spigot-(Setup))<br>
-[Bukkit Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Bukkit-(Setup))<br>
 [Feed The Beast Setup](https://github.com/kicker22004/BSCC-MC-Edition/wiki/Feed-The-Beast-(Setup))<br>
